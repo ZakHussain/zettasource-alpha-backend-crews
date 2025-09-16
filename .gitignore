@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*env/
+*venv/
+*.venv
+
+# Logs and traces
+*logs/*.txt
+*logs/*.log
+*traces/*.txt
+*traces/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+*.env.local
+*.env.production
+*.env*
+
+# Environment files
+.env
+**/.env
+*.env
+
+# Logs and traces
+arduino-codegen-crew/logs/
+arduino-codegen-crew/traces/
+
+# Python cache / temp
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node modules (if any)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
